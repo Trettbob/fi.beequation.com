@@ -5,7 +5,47 @@
     <link>https://fi.beequation.com/blog/</link>
     <description>Beequationin uutisia, matikkaideoita ja uusia oppaita.</description>
     <language>fi</language>
-    <lastBuildDate>Mon, 12 Oct 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 03 Nov 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://fi.beequation.com/blog/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Kaksinumeroisten lukujen kertolasku päässä: neljä keinoa</title>
+      <link>https://fi.beequation.com/learn/multiply-two-digit-numbers-mentally.html?utm_source=rss</link>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Miten lasket kaksinumeroisten lukujen kertolaskun päässä? Neljä menetelmää, ratkaistut esimerkit ja kahdeksan päässälaskuharjoitusta vastauksineen aikuiselle.</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://fi.beequation.com/learn/multiply-two-digit-numbers-mentally.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
+    <item>
+      <title>Matikkapulmia nopeasti valmistuville: tehtävät vastauksineen</title>
+      <link>https://fi.beequation.com/learn/teachers/maths-puzzles-for-early-finishers.html?utm_source=rss</link>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Valmiit matematiikan pulmatehtävät esiopetukseen ja 1.–6. luokalle. Kopioitavat tehtäväkortit, vihjeet, jatkokysymykset ja tarkistetut ratkaisut.</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://fi.beequation.com/learn/teachers/maths-puzzles-for-early-finishers.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
+    <item>
+      <title>Ilmaiset saavutettavat matikan monisteet lapsille</title>
+      <link>https://fi.beequation.com/learn/accessible-maths-worksheets.html?utm_source=rss</link>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Valitse alakoululaiselle isotekstinen tai lukuystävällinen matikan moniste, pistekirjoitus, kohokuva tai EPUB. Ohjeet lataamiseen, tulostamiseen ja harjoitteluun.</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://fi.beequation.com/learn/accessible-maths-worksheets.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
+    <item>
+      <title>Päässälasku nopeammaksi: aikuisen opas ja harjoitukset</title>
+      <link>https://fi.beequation.com/learn/get-faster-at-mental-maths.html?utm_source=rss</link>
+      <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Harjoittele päässälaskua hajottamalla, pyöristämällä ja korjaamalla. Aikuisen viiden minuutin harjoitus sekä kymmenen tehtävää ratkaisuineen.</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://fi.beequation.com/learn/get-faster-at-mental-maths.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
   </channel>
 </rss>
